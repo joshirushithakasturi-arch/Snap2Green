@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload - Snap2Green</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>🌿 Snap2Green</h2>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="scan.html">Scan Waste</a>
+        <a href="upload.html">Upload</a>
+        <a href="shop.html">Recycled Shop</a>
+        <a href="orders.html">Orders</a>
+        <a href="profile.html">Profile</a>
+        <a href="login.html">Logout</a>
+    </div>
+</div>
+
+<div class="page-container">
+    <div class="card">
+        <h2>Upload Waste Image</h2>
+
+        <input type="file" id="wasteImage">
+        <br><br>
+
+        <button onclick="scanWaste()">Scan Waste</button>
+
+        <p id="result"></p>
+        <p id="wallet">Wallet: 0 Points</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Scan Waste</title>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body onload="updateWalletDisplay()">
+
+<div class="navbar">
+    <h2>🌿 Snap2Green</h2>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="scan.html">Scan Waste</a>
+        <a href="upload.html">Upload</a>
+        <a href="shop.html">Recycled Shop</a>
+        <a href="orders.html">Orders</a>
+        <a href="profile.html">Profile</a>
+        <a href="login.html">Logout</a>
+    </div>
+</div>
+
+
+<div class="center-page">
+<div class="card">
+<h2>Upload Waste Image</h2>
+<input type="file">
+<button onclick="scanWaste()">Upload image</button>
+<p id="scanResult"></p>
+<div class="wallet-box">Wallet: <span id="walletAmount"></span> Points</div>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
